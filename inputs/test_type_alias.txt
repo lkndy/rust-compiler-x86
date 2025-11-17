@@ -1,0 +1,47 @@
+// Test type aliases: simple aliases and usage
+type MyInt = i64;
+type Coord = f32;
+type Counter = u32;
+type Flag = bool;
+
+// Chain of aliases (at top level)
+type Alias1 = i64;
+type Alias2 = Alias1;
+
+// Use alias in function parameter (defined at top level)
+fn add(a: MyInt, b: MyInt) -> MyInt {
+    return a + b;
+}
+
+fn main() -> i64 {
+    // Use type aliases
+    let mut x: MyInt;
+    let mut y: Coord;
+    let mut z: Counter;
+    let mut f: Flag;
+    
+    x = 42;
+    print(x);
+    
+    y = 3.14159;
+    print(y);
+    
+    z = 100;
+    print(z);
+    
+    f = true;
+    print(f);
+    
+    // Use chain of aliases
+    let mut a: Alias2;
+    a = 123;
+    print(a);
+    
+    // Use alias in function call
+    let mut result: MyInt;
+    result = add(10, 20);
+    print(result);
+    
+    return 0;
+}
+

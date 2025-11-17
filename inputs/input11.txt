@@ -1,0 +1,10 @@
+fn suma(a: i64) -> i64 {
+    let mut b: i64;
+    b = 10;
+    return a + b;
+}
+
+fn main() -> i64 {
+    print(suma(5));
+    return 0;
+}

@@ -1,0 +1,68 @@
+// Comprehensive test combining all features:
+// - All numeric types (i32, u32, i64, f32, bool)
+// - Type aliases
+// - Ternary expressions
+// - Mixed operations
+
+type Integer = i64;
+type Real = f32;
+type Index = u32;
+
+fn main() -> i64 {
+    // Type alias usage
+    let mut count: Integer;
+    let mut price: Real;
+    let mut idx: Index;
+    let mut active: bool;
+    
+    count = 100;
+    price = 99.99;
+    idx = 5;
+    active = true;
+    
+    // Arithmetic with different types
+    let mut sum: Integer;
+    sum = count + 50;
+    print(sum);
+    
+    let mut total: Real;
+    total = price * 2.0;
+    print(total);
+    
+    // Ternary expressions with type aliases
+    let mut discount: Real;
+    discount = (count > 50) ? 0.9 : 1.0;
+    print(discount);
+    
+    let mut final_price: Real;
+    final_price = price * discount;
+    print(final_price);
+    
+    // Nested ternary with mixed types
+    let mut status: Integer;
+    status = (active) ? ((count > 0) ? 1 : 0) : -1;
+    print(status);
+    
+    // Ternary in condition
+    let mut result: bool;
+    result = (idx < 10) ? true : false;
+    print(result);
+    
+    // Complex expression with ternary
+    let mut value: Real;
+    value = (count > 100) ? price * 0.8 : price * 0.95;
+    print(value);
+    
+    // Mixed arithmetic and ternary
+    let mut bonus: Integer;
+    bonus = (count > 50) ? count + 10 : count - 5;
+    print(bonus);
+    
+    // Ternary with comparisons
+    let mut max_val: Integer;
+    max_val = (count > idx) ? count : idx;
+    print(max_val);
+    
+    return 0;
+}
+

@@ -1,0 +1,39 @@
+// Test f32 (float) type: declarations, arithmetic operations, and printing
+fn main() -> i64 {
+    let mut x: f32;
+    let mut y: f32;
+    let mut z: f32;
+    
+    x = 3.14;
+    y = 2.5;
+    
+    // Addition
+    z = x + y;
+    print(z);
+    
+    // Subtraction
+    z = x - y;
+    print(z);
+    
+    // Multiplication
+    z = x * y;
+    print(z);
+    
+    // Division
+    z = x / y;
+    print(z);
+    
+    // Float literals
+    z = 1.0 + 2.0;
+    print(z);
+    
+    // Comparison
+    let mut b: bool;
+    b = x < y;
+    print(b);
+    b = x > y;
+    print(b);
+    
+    return 0;
+}
+

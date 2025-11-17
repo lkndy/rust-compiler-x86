@@ -1,0 +1,17 @@
+fn main() -> i64 {
+    let mut a: i64;
+    let mut b: i64;
+    a = 10;
+    b = 20;
+    if (a < 30) {
+        let mut b: i64;
+        b = 1;
+        print(b);
+    } else {
+        let mut b: i64;
+        b = 2;
+        print(b);
+    }
+    print(b);
+    return 0;
+}

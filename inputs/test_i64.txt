@@ -1,0 +1,45 @@
+// Test i64 (64-bit signed integer/long int) type
+fn main() -> i64 {
+    let mut x: i64;
+    let mut y: i64;
+    let mut z: i64;
+    
+    x = 1000000;
+    y = 500000;
+    
+    // Arithmetic operations
+    z = x + y;
+    print(z);
+    
+    z = x - y;
+    print(z);
+    
+    z = x * y;
+    print(z);
+    
+    z = x / y;
+    print(z);
+    
+    z = x % y;
+    print(z);
+    
+    // Large values
+    x = 9223372036854775807;  // Max i64 value
+    y = 1;
+    z = x - y;
+    print(z);
+    
+    // Comparisons
+    let mut b: bool;
+    b = x < y;
+    print(b);
+    b = x > y;
+    print(b);
+    b = x == y;
+    print(b);
+    b = x != y;
+    print(b);
+    
+    return 0;
+}
+

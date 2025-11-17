@@ -1,0 +1,43 @@
+// Test i32 (32-bit signed integer) type
+fn main() -> i64 {
+    let mut x: i32;
+    let mut y: i32;
+    let mut z: i32;
+    
+    x = 100;
+    y = 30;
+    
+    // Arithmetic operations
+    z = x + y;
+    print(z);
+    
+    z = x - y;
+    print(z);
+    
+    z = x * y;
+    print(z);
+    
+    z = x / y;
+    print(z);
+    
+    z = x % y;
+    print(z);
+    
+    // Relational operations
+    let mut b: bool;
+    b = x < y;
+    print(b);
+    b = x <= y;
+    print(b);
+    b = x > y;
+    print(b);
+    b = x >= y;
+    print(b);
+    b = x == y;
+    print(b);
+    b = x != y;
+    print(b);
+    
+    return 0;
+}
+

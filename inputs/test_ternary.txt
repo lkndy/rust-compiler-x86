@@ -1,0 +1,50 @@
+// Test ternary (conditional) expressions: cond ? e1 : e2
+fn main() -> i64 {
+    let mut x: i64;
+    let mut y: i64;
+    let mut result: i64;
+    let mut b: bool;
+    
+    // Basic ternary with integers
+    b = true;
+    result = b ? 10 : 20;
+    print(result);
+    
+    b = false;
+    result = b ? 10 : 20;
+    print(result);
+    
+    // Ternary with expressions
+    x = 5;
+    y = 10;
+    result = (x < y) ? x + y : x - y;
+    print(result);
+    
+    result = (x > y) ? x + y : x - y;
+    print(result);
+    
+    // Nested ternary
+    result = (x < y) ? ((x < 0) ? 1 : 2) : 3;
+    print(result);
+    
+    // Ternary with different types (should promote)
+    let mut f: f32;
+    f = (x < y) ? 3.14 : 2.71;
+    print(f);
+    
+    // Ternary in function call
+    print((x < y) ? 100 : 200);
+    
+    // Ternary with boolean result
+    let mut cond: bool;
+    cond = x < y;
+    b = cond ? true : false;
+    print(b);
+    
+    // Ternary in assignment
+    x = (y > 0) ? y : 0;
+    print(x);
+    
+    return 0;
+}
+
