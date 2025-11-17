@@ -456,10 +456,6 @@ TypeKind TypeCheckerVisitor::resolveType(TypeNode* tn, set<string>* visiting) {
     return TypeKind::I32;
 }
 
-// Overload for backward compatibility
-TypeKind TypeCheckerVisitor::resolveType(TypeNode* tn) {
-    return resolveType(tn, nullptr);
-}
 
 int TypeCheckerVisitor::tipe(Program *program) {
     typeEnv.clear();

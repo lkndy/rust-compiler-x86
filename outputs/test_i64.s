@@ -9,7 +9,7 @@ print_bool_fmt: .string "%d \n"
 main:
  pushq %rbp
  movq %rsp, %rbp
- subq $32, %rsp
+ subq $24, %rsp
  movq $1000000, %rax
  movq %rax, 0(%rbp)
  movq $500000, %rax
@@ -104,8 +104,8 @@ main:
  movl $0, %eax
  setl %al
  movzbq %al, %rax
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -119,8 +119,8 @@ main:
  movl $0, %eax
  setg %al
  movzbq %al, %rax
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -134,8 +134,8 @@ main:
  movl $0, %eax
  sete %al
  movzbq %al, %rax
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -149,8 +149,8 @@ main:
  movl $0, %eax
  setne %al
  movzbq %al, %rax
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax

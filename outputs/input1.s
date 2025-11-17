@@ -9,9 +9,9 @@ print_bool_fmt: .string "%d \n"
 main:
  pushq %rbp
  movq %rsp, %rbp
- subq $80, %rsp
+ subq $56, %rsp
  movq $0, %rax
- movq %rax, 0(%rbp)
+ movq %rax, -8(%rbp)
  movq $12, %rax
  pushq %rax
  movq $3, %rax
@@ -35,10 +35,10 @@ main:
  cmpq $0, %rax
  je else_1
  movq $10, %rax
- movq %rax, -24(%rbp)
+ movq %rax, -40(%rbp)
  movq $20, %rax
  movq %rax, 0(%rbp)
- movq -24(%rbp), %rax
+ movq -40(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -51,14 +51,14 @@ main:
  jmp endif_1
  else_1:
  movq $30, %rax
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
  call printf@PLT
 endif_1:
- movq 0(%rbp), %rax
+ movq -8(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -66,8 +66,8 @@ endif_1:
  jmp endif_0
  else_0:
  movq $40, %rax
- movq %rax, -80(%rbp)
- movq -80(%rbp), %rax
+ movq %rax, 0(%rbp)
+ movq 0(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax

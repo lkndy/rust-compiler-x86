@@ -9,7 +9,7 @@ print_bool_fmt: .string "%d \n"
 main:
  pushq %rbp
  movq %rsp, %rbp
- subq $40, %rsp
+ subq $48, %rsp
  movq $1, %rax
  movq %rax, -32(%rbp)
  movq -32(%rbp), %rax
@@ -163,8 +163,8 @@ end_cond_9:
 else_12:
  movsd $2.71, %xmm0
 end_cond_13:
- movq %rax, 0(%rbp)
- movq 0(%rbp), %rax
+ movq %rax, -40(%rbp)
+ movq -40(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -198,8 +198,8 @@ end_cond_15:
  movl $0, %eax
  setl %al
  movzbq %al, %rax
- movq %rax, -40(%rbp)
- movq -40(%rbp), %rax
+ movq %rax, -48(%rbp)
+ movq -48(%rbp), %rax
  cmpq $0, %rax
  je else_16
  movq $1, %rax

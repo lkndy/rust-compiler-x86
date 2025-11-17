@@ -26,10 +26,10 @@ ret
 main:
  pushq %rbp
  movq %rsp, %rbp
- subq $32, %rsp
+ subq $48, %rsp
  movq $42, %rax
- movq %rax, -16(%rbp)
- movq -16(%rbp), %rax
+ movq %rax, -32(%rbp)
+ movq -32(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -56,8 +56,8 @@ main:
  movl $0, %eax
  call printf@PLT
  movq $123, %rax
- movq %rax, -24(%rbp)
- movq -24(%rbp), %rax
+ movq %rax, -40(%rbp)
+ movq -40(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -67,8 +67,8 @@ main:
  movq $20, %rax
  mov %rax, %rsi
 call add
- movq %rax, -32(%rbp)
- movq -32(%rbp), %rax
+ movq %rax, -48(%rbp)
+ movq -48(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax

@@ -9,13 +9,13 @@ print_bool_fmt: .string "%d \n"
 suma:
  pushq %rbp
  movq %rsp, %rbp
- subq $16, %rsp
+ subq $24, %rsp
  movq %rdi,-8(%rbp)
  movq $10, %rax
- movq %rax, 0(%rbp)
+ movq %rax, -16(%rbp)
  movq 0(%rbp), %rax
  pushq %rax
- movq 0(%rbp), %rax
+ movq -16(%rbp), %rax
  movq %rax, %rcx
  popq %rax
  addq %rcx, %rax

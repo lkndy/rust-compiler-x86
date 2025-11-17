@@ -9,7 +9,7 @@ print_bool_fmt: .string "%d \n"
 main:
  pushq %rbp
  movq %rsp, %rbp
- subq $96, %rsp
+ subq $104, %rsp
  movq $100, %rax
  movq %rax, -32(%rbp)
  movsd $99.99, %xmm0
@@ -58,20 +58,20 @@ main:
 else_0:
  movsd $1, %xmm0
 end_cond_1:
- movq %rax, -48(%rbp)
- movq -48(%rbp), %rax
+ movq %rax, -56(%rbp)
+ movq -56(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
  call printf@PLT
  movq 0(%rbp), %rax
  pushq %rax
- movq -48(%rbp), %rax
+ movq -56(%rbp), %rax
  movq %rax, %rcx
  popq %rax
  imulq %rcx, %rax
- movq %rax, -56(%rbp)
- movq -56(%rbp), %rax
+ movq %rax, -64(%rbp)
+ movq -64(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -100,8 +100,8 @@ else_2:
  movq $1, %rax
  negq %rax
 end_cond_3:
- movq %rax, -64(%rbp)
- movq -64(%rbp), %rax
+ movq %rax, -72(%rbp)
+ movq -72(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -122,8 +122,8 @@ end_cond_3:
 else_6:
  movq $0, %rax
 end_cond_7:
- movq %rax, -72(%rbp)
- movq -72(%rbp), %rax
+ movq %rax, -80(%rbp)
+ movq -80(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -154,8 +154,8 @@ else_8:
  popq %rax
  imulq %rcx, %rax
 end_cond_9:
- movq %rax, -80(%rbp)
- movq -80(%rbp), %rax
+ movq %rax, -88(%rbp)
+ movq -88(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -186,8 +186,8 @@ else_10:
  popq %rax
  subq %rcx, %rax
 end_cond_11:
- movq %rax, -88(%rbp)
- movq -88(%rbp), %rax
+ movq %rax, -96(%rbp)
+ movq -96(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
@@ -208,8 +208,8 @@ end_cond_11:
 else_12:
  movq 0(%rbp), %rax
 end_cond_13:
- movq %rax, -96(%rbp)
- movq -96(%rbp), %rax
+ movq %rax, -104(%rbp)
+ movq -104(%rbp), %rax
  movq %rax, %rsi
  leaq print_fmt(%rip), %rdi
  movl $0, %eax
